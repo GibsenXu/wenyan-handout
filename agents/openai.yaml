@@ -1,0 +1,4 @@
+interface:
+  display_name: "文言文三对照讲义"
+  short_description: "依据高中试卷和答案生成逐句对照、译文挖空、语境注释的可打印Word讲义"
+  default_prompt: "使用 $wenyan-handout 将上传的试卷及答案整理成文言文三对照学生填空版。"
